@@ -31,7 +31,7 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="font-bold text-gray-900 text-lg">Visit Us</h4>
-                  <p className="text-gray-500">123 Creative Studio Lane,<br />Lahore, Pakistan</p>
+                  <p className="text-gray-500">641/A Block E Sabzazar,<br />Lahore, Pakistan</p>
                 </div>
               </div>
 
@@ -63,6 +63,23 @@ export function Contact() {
           <div className="bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
             <h3 className="text-2xl font-heading font-bold text-gray-900 mb-6">Send a Message</h3>
             <ContactForm />
+          </div>
+        </div>
+
+        {/* Map Section */}
+        <div className="mt-20">
+          <h2 className="text-2xl font-heading font-bold text-gray-900 mb-6">Find Us on Map</h2>
+          <div className="w-full h-[400px] rounded-2xl overflow-hidden shadow-md border border-gray-100">
+            <iframe 
+              width="100%" 
+              height="100%" 
+              frameBorder="0" 
+              scrolling="no" 
+              marginHeight={0} 
+              marginWidth={0} 
+              src="https://maps.google.com/maps?q=641/A%20Block%20E%20Sabzazar,%20Lahore,%20Pakistan&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              title="Calm Wind Films Location"
+            ></iframe>
           </div>
         </div>
       </div>
